@@ -1,0 +1,230 @@
+#header{
+    background-color: rgb(47, 37, 37);
+    padding: 20px;
+}
+
+header{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+nav a{
+    color: aliceblue;
+    font-family: poppins;
+    text-transform: uppercase;
+    font-weight: bold;
+    line-height: 30px;
+}
+#body{
+    background-color: rgb(223, 244, 223);
+    padding: 50px;
+}
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}  
+h2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+}
+
+
+.img3{
+    height: 370px;
+    width: 700px;
+}
+.img4{
+    height: 470x;
+    width: 800px;
+}
+.img5{
+    height: 470x;
+    width: 800px;
+}
+a:hover{
+    background-color: cyan;
+    color: black;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    
+   
+}
+nav a{
+    text-decoration: none;
+    padding: 5px;
+}
+
+
+#contactform{
+    background-color: rgb(231, 238, 243);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px black;
+}
+label{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#name{
+width: 1300px;
+padding: 5px;
+border-radius: 5px;
+}
+#subject{
+width: 1300px;
+padding: 5px;
+border-radius: 5px;
+}
+#message{
+    width: 1300px;
+    padding: 5px;
+    border-radius: 5px; 
+}
+#button{
+    background-color: rgb(47, 37, 37);
+    color: aliceblue;
+    padding: 5px;
+    width: 1300px;
+    border-radius: 10px;
+}
+#applyforjobs{
+    background-color: rgb(231, 238, 243);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px black;
+}
+#newname{
+width: 1300px;
+padding: 5px;
+border-radius: 5px;
+}
+#jobtitle{
+width: 1300px;
+padding: 5px;
+border-radius: 5px;
+}
+#salary{
+width: 1300px;
+padding: 5px;
+border-radius: 5px;
+}
+#education{
+width: 1300px;
+padding: 5px;
+border-radius: 5px;
+}
+#button:hover{
+    background-color: black;
+}
+@media (max-width: 640px){
+
+    nav{
+        flex-wrap: wrap;
+    }
+    nav a{
+        width: 100%;
+        text-align: center;
+    }
+    .img2{
+        width: 400px;
+        height: 200px;
+    }
+    
+    .img3{
+        width: 400px;
+        height: 200px;
+    }
+    .img4{
+        width: 400px;
+        height: 200px;
+    }
+    .img5{
+        width: 400px;
+        height: 200px;
+    }
+    .img{
+        width: 300px;
+        height: 200px 
+    }
+    #name{
+    width: 300px;
+    }
+    #subject{
+        width: 300px;
+    }
+    #message{
+        width: 300px;
+    }
+    #button{
+        width: 300px;
+    }
+    
+    
+    #jobtitle{
+        width: 300px;
+    }
+    #salary{
+        width: 300px;
+    }
+    #education{
+        width: 300px;
+    }
+    #newname{
+        width: 300px;
+    }
+}
+@media screen and (min-width: 641px) and (max-width:940px) {
+    nav{
+        flex-wrap: wrap;
+    }
+    
+    .img2{
+        width: 500px;
+        height: 300px;
+    }
+    
+    .img3{
+        width: 500px;
+        height: 300px;
+    }
+    .img4{
+        width: 500px;
+        height: 300px;
+    }
+    .img5{
+        width: 500px;
+        height: 300px;
+    }
+    .img{
+        width: 450px;
+        height: 300px;
+    }
+    #name{
+        width: 500px;
+        }
+        #subject{
+            width: 500px;
+        }
+        #message{
+            width: 500px;
+        }
+        #button{
+            width: 500px;
+        }
+        
+        #jobtitle{
+            width: 500px;
+        }
+        #salary{
+            width: 500px;
+        }
+        #education{
+            width: 500px;
+        }
+        #newname{
+            width: 500px;
+        }
+}
+
